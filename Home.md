@@ -25,6 +25,7 @@ A help desk ticketing system is help desk software that collects and tracks all 
 * **Multilingual**:-should support multiple languages
 
 * **Search engine**:-quickly find tickets by keywords, advanced search by ticket date, users, companies, tags, custom fields etc.
+* **Organizing** tickets based on tags, like complaints is one tag, suggestions is one tag and so on
 
 **SOURCES**:-
 * [JitBit](https://www.jitbit.com/helpdesk/helpdesk-features/)
